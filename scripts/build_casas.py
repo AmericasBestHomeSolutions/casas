@@ -370,6 +370,11 @@ def emit_pages() -> int:
 def main() -> None:
     import sys
     sys.path.insert(0, str(Path(__file__).resolve().parent))
+    # When portal-sync has checked out the homes repo, use that copy of the
+    # shared generators so Street View badges/alts stay in the site's language.
+    homes_scripts = ROOT / "_homes" / "scripts"
+    if homes_scripts.is_dir():
+        sys.path.insert(0, str(homes_scripts))
     import excluded_homes   # data/excluded-homes.json: junk/duplicate ids the master list keeps re-adding
     # the English clone's list too, when it sits next to this one (the Mac: ~/Lonchando/sites/homes)
     gone = excluded_homes.apply(ROOT, "es", extra=(ROOT.parent / "homes", ROOT / "_homes"))
