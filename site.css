@@ -494,7 +494,6 @@ body.page-search .view-toggle { bottom: 16px; }
   body.page-search .brand .bn small { display: none; }
   body.page-search .brand .bn { font-size: 15px; }
 }
-.card-book{display:none !important}
 .card-face img{object-position:50% 60%}
 .see-all{display:flex;align-items:center;justify-content:center;min-height:220px;flex:0 0 min(78vw,300px);background:#E6EEFA;color:#15315e;font-weight:800;text-decoration:none;border-radius:16px;padding:16px;text-align:center}
 .hero-block{margin:8px 16px 16px}
