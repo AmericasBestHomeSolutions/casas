@@ -251,7 +251,7 @@ const BOOK_HREF = {
   "woodriver-il-46-eckhard": "/agendar/46-eckhard",
   "zeigler-il-105-baggott": "/agendar/105-baggott"
 };
-const BOOK_CLOSED = ["carbondale-il-303-sycamore", "decatur-il-1012-wood", "decatur-il-1444-clay", "decatur-il-1822-decatur", "decatur-il-1926-monroe", "decatur-il-1947-sir", "madison-il-1532-5th", "nokomis-il-524-albert", "peoria-il-2807-nevada", "rossville-il-304-gilbert", "saginaw-mi-2128-fordney", "springfield-il-1132-oak", "stlouis-mo-4627-maffitt", "stlouis-mo-7534-blanding", "urbana-il-2002-country"];
+const BOOK_CLOSED = ["carbondale-il-303-sycamore", "decatur-il-1012-wood", "decatur-il-1444-clay", "decatur-il-1926-monroe", "decatur-il-1947-sir", "madison-il-1532-5th", "nokomis-il-524-albert", "peoria-il-2807-nevada", "rossville-il-304-gilbert", "saginaw-mi-2128-fordney", "springfield-il-1132-oak", "stlouis-mo-4627-maffitt", "stlouis-mo-7534-blanding", "urbana-il-2002-country"];
 const BOOK_CRM = "https://owner.getownerfinancedhomes.com/book";
 function bookHref(homeId){
   if(BOOK_CLOSED.indexOf(homeId) !== -1) return encodeURIComponent(homeId) + '.html';
