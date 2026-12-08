@@ -108,12 +108,5 @@ const LISTED_ON = {
   "stlouis-mo-6013-lucille": "2026-12-07",
   "stlouis-mo-924-elias": "2026-12-07",
   "woodriver-il-110-12th": "2026-12-07",
-  "zeigler-il-105-baggott": "2026-12-07",
-  "barling-ar-2207-k": "2026-12-07",
-  "decatur-il-1755-monroe": "2026-12-07",
-  "eaststlouis-il-2120-st": "2026-12-07",
-  "hammond-il-809-don": "2026-12-07",
-  "peoria-il-2313-wiswall": "2026-12-07",
-  "stlouis-mo-4323-obear": "2026-12-07",
-  "stlouis-mo-5461-hamilton": "2026-12-07"
+  "zeigler-il-105-baggott": "2026-12-07"
 };
