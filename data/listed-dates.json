@@ -150,7 +150,6 @@
   "montgomery-al-801-patton": null,
   "peoria-il-1825-idaho": null,
   "stlouis-mo-5044-claxton": null,
-  "nokomis-il-524-albert": null,
   "decatur-il-1444-clay": null,
   "decatur-il-1112-main": null,
   "stlouis-mo-1924-belt": null,
@@ -267,5 +266,10 @@
   "decatur-il-1755-monroe": "2026-12-08",
   "decatur-il-1811-morgan": "2026-12-08",
   "stlouis-mo-8401-broadway": "2026-12-08",
-  "witt-il-529-2nd": "2026-12-08"
+  "witt-il-529-2nd": "2026-12-08",
+  "decatur-il-1061-decatur": "2026-12-09",
+  "hurst-il-211-seba": "2026-12-09",
+  "peoria-il-2107-wiswall": "2026-12-09",
+  "saginaw-mi-657-14th": "2026-12-09",
+  "stlouis-mo-5516-acme": "2026-12-09"
 }

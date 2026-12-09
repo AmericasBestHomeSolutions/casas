@@ -34,6 +34,7 @@ const BOOK_HREF = {
   "danville-va-422-thomas": "/agendar/422-thomas",
   "decatur-il-1010-cleveland": "/agendar/1010-cleveland",
   "decatur-il-1015-monroe": "/agendar/1015-monroe",
+  "decatur-il-1061-decatur": "/agendar/1061-decatur",
   "decatur-il-1096-green": "/agendar/1096-green",
   "decatur-il-1103-prairie": "/agendar/1103-prairie",
   "decatur-il-1112-main": "/agendar/1112-main",
@@ -52,7 +53,6 @@ const BOOK_HREF = {
   "decatur-il-1353-morgan": "/agendar/1353-morgan",
   "decatur-il-1365-walnut": "/agendar/1365-walnut",
   "decatur-il-1373-university": "/agendar/1373-university",
-  "decatur-il-1375-maple": "/agendar/1375-maple",
   "decatur-il-1421-sedgwick": "/agendar/1421-sedgwick",
   "decatur-il-1428-gulick": "/agendar/1428-gulick",
   "decatur-il-1435-woodford": "/agendar/1435-woodford",
@@ -161,6 +161,7 @@ const BOOK_HREF = {
   "granitecity-il-2444-hodges": "/agendar/2444-hodges",
   "granitecity-il-2820-ralph": "/agendar/2820-ralph",
   "hillsdale-mo-2123-rosebud": "/agendar/2123-rosebud",
+  "hurst-il-211-seba": "/agendar/211-seba",
   "jackson-ms-2112-paden": "/agendar/2112-paden",
   "jackson-ms-35223524-martin": "/agendar/35223524-martin",
   "jackson-ms-4228-johnson": "/agendar/4228-johnson",
@@ -193,6 +194,7 @@ const BOOK_HREF = {
   "peoria-il-1829-stanley": "/agendar/1829-stanley",
   "peoria-il-2012-marquette": "/agendar/2012-marquette",
   "peoria-il-2049-gale": "/agendar/2049-gale",
+  "peoria-il-2107-wiswall": "/agendar/2107-wiswall",
   "peoria-il-2309-malone": "/agendar/2309-malone",
   "peoria-il-2421-lincoln": "/agendar/2421-lincoln",
   "peoria-il-2807-marquette": "/agendar/2807-marquette",
@@ -200,6 +202,7 @@ const BOOK_HREF = {
   "peoria-il-800-greenlawn": "/agendar/800-greenlawn",
   "saginaw-mi-3229-fulton": "/agendar/3229-fulton",
   "saginaw-mi-505-yale": "/agendar/505-yale",
+  "saginaw-mi-657-14th": "/agendar/657-14th",
   "springfield-il-1921-edwards": "/agendar/1921-edwards",
   "springfield-il-2949-foxbridge": "/agendar/2949-foxbridge",
   "stlouis-mo-10135-baron": "/agendar/10135-baron",
@@ -234,6 +237,7 @@ const BOOK_HREF = {
   "stlouis-mo-5359-maffit": "/agendar/5359-maffit",
   "stlouis-mo-5445-robin": "/agendar/5445-robin",
   "stlouis-mo-5515-alcott": "/agendar/5515-alcott",
+  "stlouis-mo-5516-acme": "/agendar/5516-acme",
   "stlouis-mo-5532-robin": "/agendar/5532-robin",
   "stlouis-mo-5556-floy": "/agendar/5556-floy",
   "stlouis-mo-5621-sunbury": "/agendar/5621-sunbury",
@@ -256,7 +260,7 @@ const BOOK_HREF = {
   "woodriver-il-46-eckhard": "/agendar/46-eckhard",
   "zeigler-il-105-baggott": "/agendar/105-baggott"
 };
-const BOOK_CLOSED = ["carbondale-il-303-sycamore", "decatur-il-1012-wood", "decatur-il-1444-clay", "decatur-il-1926-monroe", "decatur-il-1947-sir", "madison-il-1532-5th", "nokomis-il-524-albert", "peoria-il-2807-nevada", "rossville-il-304-gilbert", "saginaw-mi-2128-fordney", "springfield-il-1132-oak", "stlouis-mo-4627-maffitt", "stlouis-mo-7534-blanding", "urbana-il-2002-country"];
+const BOOK_CLOSED = ["carbondale-il-303-sycamore", "decatur-il-1012-wood", "decatur-il-1375-maple", "decatur-il-1444-clay", "decatur-il-1926-monroe", "decatur-il-1947-sir", "madison-il-1532-5th", "peoria-il-2807-nevada", "rossville-il-304-gilbert", "saginaw-mi-2128-fordney", "springfield-il-1132-oak", "stlouis-mo-4627-maffitt", "stlouis-mo-7534-blanding", "urbana-il-2002-country"];
 const BOOK_CRM = "https://owner.getownerfinancedhomes.com/book";
 function bookHref(homeId){
   if(BOOK_CLOSED.indexOf(homeId) !== -1) return encodeURIComponent(homeId) + '.html';
