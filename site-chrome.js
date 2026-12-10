@@ -15,6 +15,8 @@
   const file = (location.pathname.split("/").pop() || "index.html").toLowerCase();
   const mapToEN = {
     "como-funciona.html": "/how-it-works",
+    "preguntas.html": "/faq.html",
+    "preguntas": "/faq.html",
     "nosotros.html": "/about",
     "contacto.html": "/contact",
     "politica-de-privacidad.html": "/privacy-policy",
@@ -23,6 +25,8 @@
   };
   const mapToES = {
     "how-it-works.html": "/como-funciona.html",
+    "faq.html": "/preguntas.html",
+    "faq": "/preguntas.html",
     "about.html": "/nosotros",
     "contact.html": "/contacto",
     "privacy-policy.html": "/politica-de-privacidad",
@@ -55,13 +59,13 @@
       ["/como-funciona.html", "Cómo funciona"],
       ["/#por-que", "Comprar o rentar"],
       ["/nosotros", "Nosotros"],
-      ["/#faq", "Preguntas"]
+      ["/preguntas.html", "Preguntas"]
     ] : [
       ["/#listings", "Homes"],
       ["/how-it-works", "How it works"],
       ["/#why-buy", "Why buy vs rent"],
       ["/about", "About us"],
-      ["/#faq", "FAQ"]
+      ["/faq.html", "FAQ"]
     ];
     menu.innerHTML = links.map(function (pair) {
       return '<a href="' + pair[0] + '">' + pair[1] + "</a>";
