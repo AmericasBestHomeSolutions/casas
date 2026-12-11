@@ -1008,13 +1008,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/peoria-il-2421-lincoln.jpg": {
-      "fp": "248649:22a0a290b2979efc1ed3b3f0b4d31addaae6c677",
-      "h": 640,
-      "out": "images/cards/peoria-il-2421-lincoln-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/peoria-il-2807-nevada.jpg": {
       "fp": "323476:a7cab8778bdb52c658674acdb2c84acd3a90ab5f",
       "h": 360,
@@ -1246,13 +1239,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/stlouis-mo-5621-sunbury.jpg": {
-      "fp": "445178:59fcfc626d801a21751b2c57d72782ef38472c79",
-      "h": 640,
-      "out": "images/cards/stlouis-mo-5621-sunbury-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/stlouis-mo-5645-hodiamont.jpg": {
       "fp": "363200:9bedb40d17c36a563096cdcd79d012de4acdb020",
       "h": 640,
@@ -1365,6 +1351,13 @@
       "w": 480,
       "w320": 320
     },
+    "images/sv/decatur-il-1011-prairie.jpg": {
+      "fp": "141208:269610ddf393701e73935bd8d5a5a91661fa9c84",
+      "h": 480,
+      "out": "images/cards/decatur-il-1011-prairie-480.webp",
+      "w": 480,
+      "w320": 320
+    },
     "images/sv/decatur-il-1012-wood.jpg": {
       "fp": "83413:4ed48fd6f3d59648df066146096e0dd54c94fa85",
       "h": 480,
@@ -1474,6 +1467,13 @@
       "fp": "94977:93a43ff1aac1262c89b80ab2647cb3d142fbfa20",
       "h": 480,
       "out": "images/cards/decatur-il-346-18th-480.webp",
+      "w": 480,
+      "w320": 320
+    },
+    "images/sv/decatur-il-623-sycamore.jpg": {
+      "fp": "131223:bdff2b7fcd3981bf49c52fdc353c1ed2e98a561d",
+      "h": 480,
+      "out": "images/cards/decatur-il-623-sycamore-480.webp",
       "w": 480,
       "w320": 320
     },
@@ -1610,6 +1610,20 @@
       "w": 480,
       "w320": 320
     },
+    "images/sv/hartford-il-503-market.jpg": {
+      "fp": "89219:69367b733ff7b2f149c33b8a0971c39b8101b38c",
+      "h": 480,
+      "out": "images/cards/hartford-il-503-market-480.webp",
+      "w": 480,
+      "w320": 320
+    },
+    "images/sv/highlandpark-mi-19172-andover.jpg": {
+      "fp": "76495:9ee41c8ec90e87486813cc93ca9b1d046ff39487",
+      "h": 480,
+      "out": "images/cards/highlandpark-mi-19172-andover-480.webp",
+      "w": 480,
+      "w320": 320
+    },
     "images/sv/hurst-il-211-seba.jpg": {
       "fp": "75467:2ea327187ff01df23728a99a2e293f6ec7655050",
       "h": 480,
@@ -1631,13 +1645,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/sv/jennings-mo-5319-wilborn.jpg": {
-      "fp": "72316:eeaed317bfac64798c1f221d6925bd15d9136d68",
-      "h": 480,
-      "out": "images/cards/jennings-mo-5319-wilborn-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/sv/jennings-mo-7150-garesche.jpg": {
       "fp": "105150:ef867c9295877e40ccbee212960e9adaf1e5fd2e",
       "h": 480,
@@ -1649,13 +1656,6 @@
       "fp": "87609:d3e482ff34b0f1cc4b67c3ed43c3360637c3ba2e",
       "h": 480,
       "out": "images/cards/johnstown-pa-118-kingston-480.webp",
-      "w": 480,
-      "w320": 320
-    },
-    "images/sv/johnstown-pa-13-cox.jpg": {
-      "fp": "143136:f4809bc9c92191446986d0c377cfdecff2300008",
-      "h": 480,
-      "out": "images/cards/johnstown-pa-13-cox-480.webp",
       "w": 480,
       "w320": 320
     },
@@ -1684,6 +1684,13 @@
       "fp": "115054:f76427e7a2145bac9e311f93aec5bb0e6c31e3ae",
       "h": 480,
       "out": "images/cards/peoria-il-1214-butler-480.webp",
+      "w": 480,
+      "w320": 320
+    },
+    "images/sv/peoria-il-2012-marquett.jpg": {
+      "fp": "139733:bff09aea4a65951197e6469582a18ee133b140ef",
+      "h": 480,
+      "out": "images/cards/peoria-il-2012-marquett-480.webp",
       "w": 480,
       "w320": 320
     },
@@ -1803,6 +1810,13 @@
       "fp": "113721:096a74f9ce0b7e451832e837561f2efdf051550c",
       "h": 480,
       "out": "images/cards/stlouis-mo-6013-lucille-480.webp",
+      "w": 480,
+      "w320": 320
+    },
+    "images/sv/stlouis-mo-6019-emma.jpg": {
+      "fp": "108849:764a0236690433efa41484b5c9328d0e9f3ce5cb",
+      "h": 480,
+      "out": "images/cards/stlouis-mo-6019-emma-480.webp",
       "w": 480,
       "w320": 320
     },
