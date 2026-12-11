@@ -122,7 +122,7 @@
     const similar = `/?q=${encodeURIComponent([h.city, h.state].filter(Boolean).join(", "))}`;
     const action = pending
       ? `<a class="card-book" href="${similar}">Visitas cerradas: ver casas parecidas</a>`
-      : `<a class="card-book" href="${book}">Reservar ahora</a>`;
+      : `<a class="card-book" href="${book}">Agendar visita</a>`;
     const away = (opts && opts.away != null) ? `<div class="card-away">a unas ${opts.away} millas</div>` : "";
     return `
     <div class="card${h.contractor?" is-cs":""}${pending?" is-pending":""}" data-hid="${h.id}">
