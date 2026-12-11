@@ -126,13 +126,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/carbondale-il-303-sycamore.jpg": {
-      "fp": "257311:f71418ab766e59141af8eaad5f43a7276793d4ba",
-      "h": 640,
-      "out": "images/cards/carbondale-il-303-sycamore-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/carbondale-il-501-carico.jpg": {
       "fp": "399079:9a546852b9b467ba6bba7891e9419ecf8005c1e3",
       "h": 640,
@@ -371,13 +364,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/decatur-il-1690-johns.jpg": {
-      "fp": "261984:19a6f02414b8358cbf75f663d0f539ca5048fd60",
-      "h": 640,
-      "out": "images/cards/decatur-il-1690-johns-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/decatur-il-1746-woodford.jpg": {
       "fp": "236174:f0d557ec9d0fbc4bd5cf1392293128bcd3eab78f",
       "h": 640,
@@ -428,7 +414,7 @@
       "w320": 320
     },
     "images/decatur-il-1830-lowber.jpg": {
-      "fp": "192770:3b521804585787f7f2e2100b04bc2a31aa716eae",
+      "fp": "77382:a698f6b4e24b518bc9b683233b336562edf54da6",
       "h": 640,
       "out": "images/cards/decatur-il-1830-lowber-480.webp",
       "w": 480,
@@ -812,6 +798,13 @@
       "w": 480,
       "w320": 320
     },
+    "images/galesburg-il-235-whitesboro.jpg": {
+      "fp": "87372:5e1498b9ffe61a85657c228214ccca0649ed7fa9",
+      "h": 640,
+      "out": "images/cards/galesburg-il-235-whitesboro-480.webp",
+      "w": 480,
+      "w320": 320
+    },
     "images/galesburg-il-343-pine.jpg": {
       "fp": "295266:ba2deaeb1f04b66dc7a013ab63483c59ca22a342",
       "h": 637,
@@ -938,6 +931,13 @@
       "w": 480,
       "w320": 320
     },
+    "images/peoria-il-1214-butler.jpg": {
+      "fp": "196015:5e49e81a7cee386167f09498af8f5227328e1512",
+      "h": 360,
+      "out": "images/cards/peoria-il-1214-butler-480.webp",
+      "w": 480,
+      "w320": 320
+    },
     "images/peoria-il-1610-lydia.jpg": {
       "fp": "148642:7ad4a7d4ea8c569517b41b837bffcd249c46a7ec",
       "h": 640,
@@ -1008,13 +1008,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/peoria-il-2807-nevada.jpg": {
-      "fp": "323476:a7cab8778bdb52c658674acdb2c84acd3a90ab5f",
-      "h": 360,
-      "out": "images/cards/peoria-il-2807-nevada-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/peoria-il-422-louisa.jpg": {
       "fp": "191743:577cd03cdd18cbfd808eaf839fe6f9acffbf2558",
       "h": 637,
@@ -1042,13 +1035,6 @@
       "out": "images/cards/saginaw-mi-505-yale-480.webp",
       "w": 480,
       "w320": 320
-    },
-    "images/springfield-il-1132-oak.jpg": {
-      "fp": "22882:b37d96fc6add3f96d67d9a87b249012a0de0bfbf",
-      "h": 360,
-      "out": "images/cards/springfield-il-1132-oak-480.webp",
-      "w": 270,
-      "w320": 0
     },
     "images/springfield-il-2949-foxbridge.jpg": {
       "fp": "326718:a461548d0caf8ff58ab27c2beef09c77f36050ed",
@@ -1358,13 +1344,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/sv/decatur-il-1012-wood.jpg": {
-      "fp": "83413:4ed48fd6f3d59648df066146096e0dd54c94fa85",
-      "h": 480,
-      "out": "images/cards/decatur-il-1012-wood-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/sv/decatur-il-1015-monroe.jpg": {
       "fp": "77812:b905564f122fe07ea1e1db7709d1b18b68851bac",
       "h": 480,
@@ -1439,13 +1418,6 @@
       "fp": "138520:703134f6706ed57b54ac22b3a270f97f4cacefda",
       "h": 480,
       "out": "images/cards/decatur-il-1760-edward-480.webp",
-      "w": 480,
-      "w320": 320
-    },
-    "images/sv/decatur-il-1926-monroe.jpg": {
-      "fp": "130549:bd90283c44d83f1f1d1a34154158dbe3221b294d",
-      "h": 480,
-      "out": "images/cards/decatur-il-1926-monroe-480.webp",
       "w": 480,
       "w320": 320
     },
@@ -1596,13 +1568,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/sv/galesburg-il-235-whitesboro.jpg": {
-      "fp": "108810:84ddaa9fc40f39c8a3bcd5e2a7dfdaa27321a0b3",
-      "h": 480,
-      "out": "images/cards/galesburg-il-235-whitesboro-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/sv/granitecity-il-2444-hodges.jpg": {
       "fp": "92772:dbbb2db1efe27b461917e491dfc8d2c9ac5a249f",
       "h": 480,
@@ -1677,13 +1642,6 @@
       "fp": "134623:9f2b36fda045b919167a07cec75681969474c740",
       "h": 480,
       "out": "images/cards/mountvernon-il-718-harrison-480.webp",
-      "w": 480,
-      "w320": 320
-    },
-    "images/sv/peoria-il-1214-butler.jpg": {
-      "fp": "115054:f76427e7a2145bac9e311f93aec5bb0e6c31e3ae",
-      "h": 480,
-      "out": "images/cards/peoria-il-1214-butler-480.webp",
       "w": 480,
       "w320": 320
     },
@@ -1771,13 +1729,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/sv/stlouis-mo-4627-maffitt.jpg": {
-      "fp": "74006:f215c3e052d5d6a3152e54e8cbabab67d2f43200",
-      "h": 480,
-      "out": "images/cards/stlouis-mo-4627-maffitt-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/sv/stlouis-mo-5359-maffit.jpg": {
       "fp": "78872:ccd34d04a85dfdf2925bfb1e19e8193df42d54da",
       "h": 480,
@@ -1789,13 +1740,6 @@
       "fp": "82262:9d81e51310a03f3d8796e3c86109358dd23b2cfc",
       "h": 480,
       "out": "images/cards/stlouis-mo-5445-robin-480.webp",
-      "w": 480,
-      "w320": 320
-    },
-    "images/sv/stlouis-mo-5516-acme.jpg": {
-      "fp": "133920:9630afc5100f80b35e091d770648a59c1770a2c9",
-      "h": 480,
-      "out": "images/cards/stlouis-mo-5516-acme-480.webp",
       "w": 480,
       "w320": 320
     },
@@ -1827,13 +1771,6 @@
       "w": 480,
       "w320": 320
     },
-    "images/sv/stlouis-mo-7534-blanding.jpg": {
-      "fp": "122863:89b4bec53a9d330fa50a5d0e5d032659d38848fb",
-      "h": 480,
-      "out": "images/cards/stlouis-mo-7534-blanding-480.webp",
-      "w": 480,
-      "w320": 320
-    },
     "images/sv/stlouis-mo-924-elias.jpg": {
       "fp": "109528:e3bfbfbf77ffd2556ccd1f9a6a486a09a6235723",
       "h": 480,
@@ -1859,13 +1796,6 @@
       "fp": "127840:d59d769cc645deb5a0707f90b4455b6a0268addd",
       "h": 480,
       "out": "images/cards/zeigler-il-105-baggott-480.webp",
-      "w": 480,
-      "w320": 320
-    },
-    "images/urbana-il-2002-country.jpg": {
-      "fp": "259204:697152d39b44473532a4d80fec8b6ea5418b34c5",
-      "h": 320,
-      "out": "images/cards/urbana-il-2002-country-480.webp",
       "w": 480,
       "w320": 320
     },

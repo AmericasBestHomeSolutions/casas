@@ -58,6 +58,7 @@ const BOOK_HREF = {
   "decatur-il-1428-gulick": "/agendar/1428-gulick",
   "decatur-il-1435-woodford": "/agendar/1435-woodford",
   "decatur-il-1439-jasper": "/agendar/1439-jasper",
+  "decatur-il-1444-clay": "/agendar/1444-clay",
   "decatur-il-1505-walnut": "/agendar/1505-walnut",
   "decatur-il-1527-decatur": "/agendar/1527-decatur",
   "decatur-il-1527-oakland": "/agendar/1527-oakland",
@@ -175,6 +176,7 @@ const BOOK_HREF = {
   "lewistown-il-714-adams": "/agendar/714-adams",
   "macomb-il-437-pierce": "/agendar/437-pierce",
   "macomb-il-526-chandler": "/agendar/526-chandler",
+  "madison-il-1532-5th": "/agendar/1532-5th",
   "madison-il-1541-5th": "/agendar/1541-5th",
   "marion-in-1523-marion": "/agendar/1523-marion",
   "montgomery-al-298-broadway": "/agendar/298-broadway",
@@ -200,6 +202,7 @@ const BOOK_HREF = {
   "peoria-il-2807-marquette": "/agendar/2807-marquette",
   "peoria-il-422-louisa": "/agendar/422-louisa",
   "peoria-il-800-greenlawn": "/agendar/800-greenlawn",
+  "rossville-il-304-gilbert": "/agendar/304-gilbert",
   "saginaw-mi-3229-fulton": "/agendar/3229-fulton",
   "saginaw-mi-505-yale": "/agendar/505-yale",
   "saginaw-mi-657-14th": "/agendar/657-14th",
@@ -259,7 +262,7 @@ const BOOK_HREF = {
   "woodriver-il-46-eckhard": "/agendar/46-eckhard",
   "zeigler-il-105-baggott": "/agendar/105-baggott"
 };
-const BOOK_CLOSED = ["carbondale-il-303-sycamore", "decatur-il-1012-wood", "decatur-il-1444-clay", "decatur-il-1690-johns", "decatur-il-1926-monroe", "madison-il-1532-5th", "peoria-il-2807-nevada", "rossville-il-304-gilbert", "springfield-il-1132-oak", "stlouis-mo-4627-maffitt", "stlouis-mo-5516-acme", "stlouis-mo-7534-blanding", "urbana-il-2002-country"];
+const BOOK_CLOSED = [];
 const BOOK_CRM = "https://owner.getownerfinancedhomes.com/book";
 function bookHref(homeId){
   if(BOOK_CLOSED.indexOf(homeId) !== -1) return encodeURIComponent(homeId) + '.html';
