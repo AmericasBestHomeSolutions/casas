@@ -88,7 +88,6 @@ const BOOK_HREF = {
   "decatur-il-2081-college": "/agendar/2081-college",
   "decatur-il-2109-prairie": "/agendar/2109-prairie",
   "decatur-il-2132-church": "/agendar/2132-church",
-  "decatur-il-234-home": "/agendar/234-home",
   "decatur-il-2448-wood": "/agendar/2448-wood",
   "decatur-il-2616-logan": "/agendar/2616-logan",
   "decatur-il-2618-garfield": "/agendar/2618-garfield",
@@ -260,7 +259,7 @@ const BOOK_HREF = {
   "woodriver-il-46-eckhard": "/agendar/46-eckhard",
   "zeigler-il-105-baggott": "/agendar/105-baggott"
 };
-const BOOK_CLOSED = ["carbondale-il-303-sycamore", "decatur-il-1012-wood", "decatur-il-1375-maple", "decatur-il-1444-clay", "decatur-il-1926-monroe", "decatur-il-1947-sir", "madison-il-1532-5th", "peoria-il-2807-nevada", "rossville-il-304-gilbert", "saginaw-mi-2128-fordney", "springfield-il-1132-oak", "stlouis-mo-4627-maffitt", "stlouis-mo-7534-blanding", "urbana-il-2002-country"];
+const BOOK_CLOSED = ["carbondale-il-303-sycamore", "decatur-il-1012-wood", "decatur-il-1444-clay", "decatur-il-1926-monroe", "madison-il-1532-5th", "peoria-il-2807-nevada", "rossville-il-304-gilbert", "springfield-il-1132-oak", "stlouis-mo-4627-maffitt", "stlouis-mo-7534-blanding", "urbana-il-2002-country"];
 const BOOK_CRM = "https://owner.getownerfinancedhomes.com/book";
 function bookHref(homeId){
   if(BOOK_CLOSED.indexOf(homeId) !== -1) return encodeURIComponent(homeId) + '.html';
