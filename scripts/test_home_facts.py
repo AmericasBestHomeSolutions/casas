@@ -1,6 +1,7 @@
 """Schema for data/home-facts.json and the static buyer blocks."""
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -83,6 +84,39 @@ class HomeFacts(unittest.TestCase):
         html = listing_facts.eval_html(home, listing_facts.load(ROOT), "es")
         self.assertIn("El vendedor informa", html)
         self.assertNotIn("Verified", html)
+
+    def test_prune_drops_a_home_that_left_the_catalog(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data").mkdir()
+            (root / "homes.js").write_text(
+                'const HOMES = [\n  {\n    id: "keep-il-1-main",\n    address: "1 Main St",\n  },\n];\n'
+                'const SOLD_CARDS = [\n];\n',
+                encoding="utf-8",
+            )
+            doc = {
+                "version": 1,
+                "updated": "2026-11-25",
+                "homes": {
+                    "keep-il-1-main": {"condition": {}, "fit": {}},
+                    "gone-mo-2-oak": {"condition": {}, "fit": {}},
+                },
+            }
+            path = root / "data" / "home-facts.json"
+            path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            before = path.read_bytes()
+            self.assertEqual(listing_facts.prune_unlisted(root), ["gone-mo-2-oak"])
+            left = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(list(left["homes"]), ["keep-il-1-main"])
+            unchanged = path.read_bytes()
+            self.assertEqual(listing_facts.prune_unlisted(root), [])
+            self.assertEqual(path.read_bytes(), unchanged)
+            # A catalog we cannot read is not a reason to wipe the file.
+            (root / "homes.js").write_text("const HOMES = [\n];\n", encoding="utf-8")
+            kept = path.read_bytes()
+            self.assertEqual(listing_facts.prune_unlisted(root), [])
+            self.assertEqual(path.read_bytes(), kept)
+            self.assertNotEqual(kept, before)
 
 
 class Placeholders(unittest.TestCase):
