@@ -111,5 +111,6 @@ const LISTED_ON = {
   "peoria-il-2012-marquett": "2026-12-11",
   "stlouis-mo-6019-emma": "2026-12-11",
   "peoria-il-2807-marquette": "2026-12-11",
-  "stlouis-mo-4519-june": "2026-12-11"
+  "stlouis-mo-4519-june": "2026-12-11",
+  "eaststlouis-il-1311-51st": "2026-12-12"
 };

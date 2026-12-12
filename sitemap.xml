@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://casasconfinanciamiento.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getownerfinancedhomes.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://casasconfinanciamiento.com/"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://casasconfinanciamiento.com/stlouis-mo.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getownerfinancedhomes.com/stlouis-mo.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://casasconfinanciamiento.com/stlouis-mo.html"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://casasconfinanciamiento.com/eaststlouis-il.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getownerfinancedhomes.com/eaststlouis-il.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://casasconfinanciamiento.com/eaststlouis-il.html"/>
@@ -1561,14 +1561,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getownerfinancedhomes.com/eaststlouis-il-1534-55th.html"/>
   </url>
   <url>
-    <loc>https://casasconfinanciamiento.com/stlouis-mo-5333-jennings.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://getownerfinancedhomes.com/stlouis-mo-5333-jennings.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://casasconfinanciamiento.com/stlouis-mo-5333-jennings.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://getownerfinancedhomes.com/stlouis-mo-5333-jennings.html"/>
-  </url>
-  <url>
     <loc>https://casasconfinanciamiento.com/decatur-il-1174-king.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -2551,5 +2543,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://getownerfinancedhomes.com/stlouis-mo-4519-june.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://casasconfinanciamiento.com/stlouis-mo-4519-june.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getownerfinancedhomes.com/stlouis-mo-4519-june.html"/>
+  </url>
+  <url>
+    <loc>https://casasconfinanciamiento.com/eaststlouis-il-1311-51st.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getownerfinancedhomes.com/eaststlouis-il-1311-51st.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://casasconfinanciamiento.com/eaststlouis-il-1311-51st.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getownerfinancedhomes.com/eaststlouis-il-1311-51st.html"/>
   </url>
 </urlset>
