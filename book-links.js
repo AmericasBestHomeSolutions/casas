@@ -205,7 +205,6 @@ const BOOK_HREF = {
   "springfield-il-1921-edwards": "/agendar/1921-edwards",
   "springfield-il-2949-foxbridge": "/agendar/2949-foxbridge",
   "stlouis-mo-10135-baron": "/agendar/10135-baron",
-  "stlouis-mo-127-elkan": "/agendar/127-elkan",
   "stlouis-mo-1332-woodruff": "/agendar/1332-woodruff",
   "stlouis-mo-1801-engelholm": "/agendar/1801-engelholm",
   "stlouis-mo-1924-belt": "/agendar/1924-belt",

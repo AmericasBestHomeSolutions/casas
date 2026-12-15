@@ -15,7 +15,7 @@ const CONTACT = {
   makeWebhook: "https://hook.us2.make.com/h9jsckkipxxm4ngezfzldtflx4y2efo9",
 };
 
-/* --- las casas (257, generadas desde la web en inglés) --- */
+/* --- las casas (256, generadas desde la web en inglés) --- */
 const HOMES = [
   {
     id: "eaststlouis-il-2008-61st",
@@ -3587,33 +3587,6 @@ const HOMES = [
     hasPhoto: true,
     photoCount: 31,
     cardPhoto: "images/cards/decatur-il-941-waggoner-480.webp",
-    cardWidth: 480,
-    cardHeight: 640,
-    cardW320: 320,
-  },
-  {
-    id: "stlouis-mo-127-elkan",
-    address:     "127 Elkan Ave",
-    description: "$625 al mes. $1,500 para mudarse. Una casa de dos recámaras en St. Louis donde el nombre en los papeles es el suyo, no el de un casero. Adentro hay 810 pies cuadrados con dos recámaras y un baño. Su pago mensual está escrito directo en el contrato, así que en lugar de preocuparse cada año por cuánto sube la renta, sabrá exactamente cuánto debe cada mes, y cada pago lo acerca más a ser dueño del lugar. El precio de compra es $53,000, fijo desde el día que firme. Este es financiamiento del dueño, así que no hay banco, no hay solicitud de hipoteca, y no hay que esperar a que un prestamista decida su futuro. La casa se vende tal como está, así que venga a caminar por ella en persona y juzguela con sus propios ojos. Un pago así no espera para siempre, así que agende una visita ahora y póngase en la lista para ver la propiedad.",
-    descriptionLang: "es",
-    city:  "St. Louis",
-    state: "MO",
-    beds:  2,
-    baths: 1,
-    sqft:  "810",
-    lat:   38.733695,
-    lng:   -90.299287,
-    geo:   "exact",
-    status: "Available",
-    monthlyPayment: 625,
-    moveIn:         1500,
-    lockedPrice:    53000,
-    termText:       "Financiamiento del dueño a 30 años (contrato de compraventa)",
-    heroPhoto: "",
-    photos:    ["images/stlouis-mo-127-elkan-1.jpg", "images/stlouis-mo-127-elkan-2.jpg", "images/stlouis-mo-127-elkan-3.jpg", "images/stlouis-mo-127-elkan-4.jpg", "images/stlouis-mo-127-elkan-5.jpg", "images/stlouis-mo-127-elkan-6.jpg", "images/stlouis-mo-127-elkan-7.jpg", "images/stlouis-mo-127-elkan-8.jpg", "images/stlouis-mo-127-elkan-9.jpg", "images/stlouis-mo-127-elkan-10.jpg", "images/stlouis-mo-127-elkan-11.jpg", "images/stlouis-mo-127-elkan-12.jpg", "images/stlouis-mo-127-elkan-13.jpg", "images/stlouis-mo-127-elkan-14.jpg", "images/stlouis-mo-127-elkan-15.jpg", "images/stlouis-mo-127-elkan-16.jpg", "images/stlouis-mo-127-elkan-17.jpg", "images/stlouis-mo-127-elkan-18.jpg", "images/stlouis-mo-127-elkan-19.jpg", "images/stlouis-mo-127-elkan-20.jpg", "images/stlouis-mo-127-elkan-21.jpg", "images/stlouis-mo-127-elkan-22.jpg", "images/stlouis-mo-127-elkan-23.jpg", "images/stlouis-mo-127-elkan-24.jpg", "images/stlouis-mo-127-elkan-25.jpg", "images/stlouis-mo-127-elkan-26.jpg", "images/stlouis-mo-127-elkan-27.jpg", "images/stlouis-mo-127-elkan-28.jpg", "images/stlouis-mo-127-elkan-29.jpg", "images/stlouis-mo-127-elkan-30.jpg"],
-    hasPhoto: true,
-    photoCount: 31,
-    cardPhoto: "images/cards/stlouis-mo-127-elkan-480.webp",
     cardWidth: 480,
     cardHeight: 640,
     cardW320: 320,
@@ -7283,6 +7256,7 @@ const SOLD_CARDS = [
   {"street": "Bermuda Dr", "city": "St. Louis", "state": "MO", "photo": "images/sold/bxunwsarrujdcphu.jpg"},
   {"street": "Blanding Drive", "city": "St. Louis", "state": "MO", "photo": "images/sold/xxqfkuxjxcgpfkvf.jpg"},
   {"street": "Clairmont Drive", "city": "St. Louis", "state": "MO", "soldOn": "2026-11-03", "photo": "images/sold/egeexvzbvgvmwdrj.jpg"},
+  {"street": "Elkan Ave", "city": "St. Louis", "state": "MO", "soldOn": "2026-12-15", "photo": "images/sold/muzsjhrkhcymytwx.jpg"},
   {"street": "Fremont St", "city": "St. Louis", "state": "MO", "soldOn": "2026-11-03", "photo": "images/sold/avnkufzdqnkssnrq.jpg"},
   {"street": "Garth Ave", "city": "St. Louis", "state": "MO", "soldOn": "2026-11-19", "photo": "images/sold/zuwukanhwauwuhmx.jpg"},
   {"street": "Goodfellow Blvd", "city": "St. Louis", "state": "MO", "soldOn": "2026-11-25", "photo": "images/sold/tyaufhvdeegepwvq.jpg"},
