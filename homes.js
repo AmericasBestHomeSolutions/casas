@@ -15,7 +15,7 @@ const CONTACT = {
   makeWebhook: "https://hook.us2.make.com/h9jsckkipxxm4ngezfzldtflx4y2efo9",
 };
 
-/* --- las casas (275, generadas desde la web en inglés) --- */
+/* --- las casas (277, generadas desde la web en inglés) --- */
 const HOMES = [
   {
     id: "eaststlouis-il-2008-61st",
@@ -7717,6 +7717,64 @@ const HOMES = [
     cardPhoto: "images/cards/suffolk-va-541-wilson-480.webp",
     cardWidth: 480,
     cardHeight: 360,
+    cardW320: 320,
+  },
+  {
+    id: "decatur-il-1523-morgan",
+    address:     "1523 N Morgan Ave",
+    description: "$775 al mes y $2,500 para mudarse. Esta casa de 3 recámaras y 1 baño en Decatur, IL con unos 1,072 pies cuadrados le da espacio de sobra y un lugar que de verdad es suyo, sin un casero que decida si se queda. El precio de compra es $74,469, fijado por escrito cuando firma, con financiamiento del dueño y ningún banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y júzguela con sus propios ojos. Casas a este pago no se quedan mucho tiempo, así que agende una visita y reserve su horario.",
+    descriptionLang: "es",
+    city:  "Decatur",
+    state: "IL",
+    beds:  3,
+    baths: 1,
+    sqft:  "1072",
+    lat:   39.857227,
+    lng:   -88.948495,
+    geo:   "exact",
+    status: "Available",
+
+    monthlyPayment: 775,
+    moveIn:         2500,
+    lockedPrice:    74469,
+    termText:       "Financiamiento del dueño a 30 años (contrato de compraventa)",
+
+    heroPhoto: "",
+    photos:    [],
+    hasPhoto: false,
+    photoCount: 0,
+    cardPhoto: "images/cards/decatur-il-1523-morgan-480.webp",
+    cardWidth: 480,
+    cardHeight: 480,
+    cardW320: 320,
+  },
+  {
+    id: "stlouis-mo-1526-linton",
+    address:     "1526 East Linton Ave",
+    description: "$799 al mes y $4,495 para mudarse. Esta casa de 3 recámaras y 3 baños en Saint Louis, MO con unos 1,013 pies cuadrados le da espacio de sobra y un lugar que de verdad es suyo, sin un casero que decida si se queda. El precio de compra es $89,000, fijado por escrito cuando firma, con financiamiento del dueño y ningún banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y júzguela con sus propios ojos. Casas a este pago no se quedan mucho tiempo, así que agende una visita y reserve su horario.",
+    descriptionLang: "es",
+    city:  "Saint Louis",
+    state: "MO",
+    beds:  3,
+    baths: 3,
+    sqft:  "1013",
+    lat:   38.67543,
+    lng:   -90.211297,
+    geo:   "exact",
+    status: "Available",
+
+    monthlyPayment: 799,
+    moveIn:         4495,
+    lockedPrice:    89000,
+    termText:       "Financiamiento del dueño a 30 años (contrato de compraventa)",
+
+    heroPhoto: "",
+    photos:    [],
+    hasPhoto: false,
+    photoCount: 0,
+    cardPhoto: "images/cards/stlouis-mo-1526-linton-480.webp",
+    cardWidth: 480,
+    cardHeight: 480,
     cardW320: 320,
   },
 ];
