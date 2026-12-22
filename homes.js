@@ -15,7 +15,7 @@ const CONTACT = {
   makeWebhook: "https://hook.us2.make.com/h9jsckkipxxm4ngezfzldtflx4y2efo9",
 };
 
-/* --- las casas (277, generadas desde la web en inglés) --- */
+/* --- las casas (278, generadas desde la web en inglés) --- */
 const HOMES = [
   {
     id: "eaststlouis-il-2008-61st",
@@ -7799,6 +7799,10 @@ const HOMES = [
     photos:    [],
     hasPhoto: false,
     photoCount: 0,
+    cardPhoto: "images/cards/stlouis-mo-4627-maffitt-480.webp",
+    cardWidth: 480,
+    cardHeight: 480,
+    cardW320: 320,
   },
 ];
 

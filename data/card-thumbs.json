@@ -1869,6 +1869,13 @@
       "w": 480,
       "w320": 320
     },
+    "images/sv/stlouis-mo-4627-maffitt.jpg": {
+      "fp": "87319:4edd5a4365f4b40d438df553e5c8b61da8d2aca2",
+      "h": 480,
+      "out": "images/cards/stlouis-mo-4627-maffitt-480.webp",
+      "w": 480,
+      "w320": 320
+    },
     "images/sv/stlouis-mo-7316-park.jpg": {
       "fp": "92731:be2129ffa183a6bf75b9ac5b539c9751f824eb5d",
       "h": 480,
