@@ -271,7 +271,7 @@ const BOOK_HREF = {
   "woodriver-il-110-12th": "/agendar/110-12th",
   "woodriver-il-46-eckhard": "/agendar/46-eckhard"
 };
-const BOOK_CLOSED = ["centreville-il-112-88th", "detroit-mi-4510-fairview", "nokomis-il-435-cedar", "peoria-il-1214-butler", "peoria-il-2107-wiswall", "peoria-il-2511-madison", "zeigler-il-105-baggott"];
+const BOOK_CLOSED = ["centreville-il-112-88th", "detroit-mi-4510-fairview", "nokomis-il-435-cedar", "peoria-il-1214-butler", "peoria-il-2107-wiswall", "peoria-il-2511-madison", "stlouis-mo-4627-maffitt", "zeigler-il-105-baggott"];
 const BOOK_CRM = "https://owner.getownerfinancedhomes.com/book";
 function bookHref(homeId){
   if(BOOK_CLOSED.indexOf(homeId) !== -1) return encodeURIComponent(homeId) + '.html';
