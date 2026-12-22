@@ -15,7 +15,7 @@ const CONTACT = {
   makeWebhook: "https://hook.us2.make.com/h9jsckkipxxm4ngezfzldtflx4y2efo9",
 };
 
-/* --- las casas (276, generadas desde la web en inglés) --- */
+/* --- las casas (275, generadas desde la web en inglés) --- */
 const HOMES = [
   {
     id: "eaststlouis-il-2008-61st",
@@ -6759,35 +6759,6 @@ const HOMES = [
     cardPhoto: "images/cards/peoria-il-404-republic-480.webp",
     cardWidth: 480,
     cardHeight: 360,
-    cardW320: 320,
-  },
-  {
-    id: "canton-il-908-a",
-    address:     "908 A 2nd Ave",
-    description: "$975 al mes y $3,000 para mudarse. Esta casa de 3 recámaras y 1 baño en Canton, IL con unos 790 pies cuadrados le da espacio de sobra y un lugar que de verdad es suyo, sin un casero que decida si se queda. El precio de compra es $99,000, fijado por escrito cuando firma, con financiamiento del dueño y ningún banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y júzguela con sus propios ojos. Casas a este pago no se quedan mucho tiempo, así que agende una visita y reserve su horario.",
-    descriptionLang: "es",
-    city:  "Canton",
-    state: "IL",
-    beds:  3,
-    baths: 1,
-    sqft:  "790",
-    lat:   40.544945,
-    lng:   -90.032134,
-    geo:   "exact",
-    status: "Available",
-
-    monthlyPayment: 975,
-    moveIn:         3000,
-    lockedPrice:    99000,
-    termText:       "Financiamiento del dueño a 30 años (contrato de compraventa)",
-
-    heroPhoto: "",
-    photos:    [],
-    hasPhoto: false,
-    photoCount: 0,
-    cardPhoto: "images/cards/canton-il-908-a-480.webp",
-    cardWidth: 480,
-    cardHeight: 480,
     cardW320: 320,
   },
   {
