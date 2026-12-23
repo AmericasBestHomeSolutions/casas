@@ -142,34 +142,42 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--pine);box-
         <div class="star-word" id="starWord" aria-live="polite"></div>
       </div>
 
-      <div class="q">
+      <!-- 1-3 estrellas (Joe, 2026-12-23): disculpa + qué podemos mejorar. Sin enlaces públicos ni pedido de referidos. -->
+      <div class="q" id="lowBox" hidden>
+        <label class="q-label" for="lowNote">Lamentamos no haber cumplido con sus expectativas.</label>
+        <p class="q-help">Gracias por su sinceridad. ¿Qué pasó y qué nos recomienda mejorar? Mientras más detalles nos dé, más nos ayuda a mejorar.</p>
+        <textarea id="lowNote" maxlength="1500"></textarea>
+        <p class="q-help" style="margin-top:6px">Solo nuestro equipo lo lee. Nunca se comparte ni se publica.</p>
+      </div>
+
+      <div class="q" data-high>
         <span class="q-label">¿Qué fue lo que más destacó?</span>
         <p class="q-help">Toque las que apliquen.</p>
         <div class="chips" id="chips"></div>
       </div>
 
-      <div class="q">
+      <div class="q" data-high>
         <label class="q-label" for="liked">¿Qué fue lo que más le gustó de trabajar con nosotros?</label>
         <textarea id="liked" maxlength="1500"></textarea>
       </div>
 
       <div class="q">
         <label class="q-label" for="shareName">Su primer nombre (y su ciudad, si gusta)</label>
-        <p class="q-help">Solo lo vemos nosotros a menos que marque la casilla de abajo.</p>
+        <p class="q-help" data-high>Solo lo vemos nosotros a menos que marque la casilla de abajo.</p>
         <input type="text" id="shareName" maxlength="80" placeholder="María, Decatur" required>
       </div>
 
-      <div class="q">
+      <div class="q" data-high>
         <label class="share"><input type="checkbox" id="canShare"><span>Pueden compartir mi comentario en su sitio web<small>Solo primer nombre y ciudad. Nunca mostramos su dirección.</small></span></label>
       </div>
 
-      <div class="q">
+      <div class="q" data-high>
         <label class="q-label" for="privateNote">¿Algo que quiera decirnos en privado? Por ejemplo, algo que podríamos mejorar.</label>
         <p class="q-help">Opcional. Solo nuestro equipo lo lee. Nunca se comparte ni se publica.</p>
         <textarea id="privateNote" maxlength="1500"></textarea>
       </div>
 
-      <div class="q">
+      <div class="q" data-high>
         <label class="q-label" for="referral">¿Conoce a alguien que podría necesitar nuestra ayuda?</label>
         <p class="q-help">Opcional. Comparta un nombre y número y nos comunicaremos con amabilidad.</p>
         <input type="text" id="referral" maxlength="160">
@@ -186,8 +194,8 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--pine);box-
   <!-- THANKS -->
   <div class="card center" id="thanks" hidden>
     <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 7"/></svg></div>
-    <h1>¡Gracias!</h1>
-    <p class="tagline" style="margin:0 auto">Significa mucho para nosotros. Leemos cada palabra, y ayuda a que la próxima familia se sienta segura de dar el paso que usted acaba de dar.</p>
+    <h1 id="thanksTitle">¡Gracias!</h1>
+    <p id="thanksBody" class="tagline" style="margin:0 auto">Significa mucho para nosotros. Leemos cada palabra, y ayuda a que la próxima familia se sienta segura de dar el paso que usted acaba de dar.</p>
     <div class="fb-card" id="fbCard" hidden>
       <h2>Su historia podría ser la razón por la que la próxima familia encuentre su hogar.</h2>
       <p class="tagline">Ahora mismo, alguien está justo donde usted estaba hace unos meses. El banco le dijo que no, y se pregunta si es posible. Sus palabras pueden ser las que le digan que sí. Toque abajo y copiaremos lo que escribió. Usted solo lo pega en nuestra página de Facebook. Unos 20 segundos.</p>
@@ -259,7 +267,22 @@ const REVIEW = {
   }
 
   // Facebook solo para reseñas de 4-5 estrellas (decisión de Joe 2026-10-09).
-  function showThanks(r){ $("fbCard").hidden = !(r >= 4); show("thanks"); }
+  function showThanks(r){
+    $("fbCard").hidden = !(r >= 4);
+    if (isLow(r)){
+      $("shareBtn").hidden = true;
+      $("thanksTitle").textContent = "Gracias por decírnoslo.";
+      $("thanksBody").textContent = "Lamentamos haberle fallado. Nuestro equipo lee cada palabra y usaremos sus comentarios para mejorar.";
+    }
+    show("thanks");
+  }
+  function isLow(r){ return r >= 1 && r <= 3; }
+  function applyRating(r){
+    const low = isLow(r);
+    $("lowBox").hidden = !low;
+    document.querySelectorAll("#reviewForm [data-high]").forEach(el => el.hidden = low);
+    $("submitBtn").textContent = low ? "Enviar mis comentarios" : "Enviar mi reseña";
+  }
 
   // ── form widgets ───────────────────────────────────────────
   let rating = 0, lastComment = "";
@@ -274,7 +297,7 @@ const REVIEW = {
   }
   function paint(n){ [...starsEl.children].forEach(s => s.classList.toggle("on", Number(s.dataset.n) <= n)); $("starWord").textContent = REVIEW.words[n] || ""; }
   function setRating(n){
-    rating = n; paint(n);
+    rating = n; paint(n); applyRating(n);
     [...starsEl.children].forEach(s => { const on = Number(s.dataset.n) === n; s.setAttribute("aria-checked", on); s.tabIndex = on || (!n && s.dataset.n === "1") ? 0 : -1; });
     const el = starsEl.children[n-1]; if (el){ el.classList.remove("pop"); void el.offsetWidth; el.classList.add("pop"); }
     $("err").hidden = true;
@@ -304,16 +327,21 @@ const REVIEW = {
     const btn = $("submitBtn"); btn.disabled = true; btn.textContent = "Enviando...";
     const F = REVIEW.formEntries, body = new URLSearchParams();
     body.append(F.home, homeId); body.append(F.stars, String(rating));
-    [...chipsEl.children].filter(b => b.getAttribute("aria-pressed") === "true").forEach(b => body.append(F.stood, b.dataset.v));
-    if ($("liked").value.trim()) body.append(F.liked, $("liked").value.trim());
-    body.append(F.shareName, $("shareName").value.trim()); if ($("canShare").checked) body.append(F.share, REVIEW.shareValue);
-    if ($("privateNote").value.trim()) body.append(F.privateNote, $("privateNote").value.trim());
-    if ($("referral").value.trim()) body.append(F.referral, $("referral").value.trim());
+    body.append(F.shareName, $("shareName").value.trim());
+    if (isLow(rating)){
+      if ($("lowNote").value.trim()) body.append(F.privateNote, $("lowNote").value.trim());
+    } else {
+      [...chipsEl.children].filter(b => b.getAttribute("aria-pressed") === "true").forEach(b => body.append(F.stood, b.dataset.v));
+      if ($("liked").value.trim()) body.append(F.liked, $("liked").value.trim());
+      if ($("canShare").checked) body.append(F.share, REVIEW.shareValue);
+      if ($("privateNote").value.trim()) body.append(F.privateNote, $("privateNote").value.trim());
+      if ($("referral").value.trim()) body.append(F.referral, $("referral").value.trim());
+    }
     try {
       await fetch(REVIEW.formPostUrl, { method:"POST", mode:"no-cors", headers:{"Content-Type":"application/x-www-form-urlencoded"}, body: body.toString() });
       lastComment = $("liked").value.trim(); showThanks(rating);
     } catch (err){
-      btn.disabled = false; btn.textContent = "Enviar mi reseña";
+      btn.disabled = false; applyRating(rating);
       $("err").textContent = "No se pudo enviar. Intente de nuevo, o use el formulario sencillo de abajo."; $("err").hidden = false;
     }
   });
