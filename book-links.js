@@ -13,7 +13,6 @@ const BOOK_HREF = {
   "cahokia-il-11-delores": "/agendar/11-delores",
   "cahokia-il-1106-st": "/agendar/1106-st",
   "cahokia-il-1140-saint": "/agendar/1140-saint",
-  "cahokia-il-1320-williams": "/agendar/1320-williams",
   "cahokia-il-1922-harvest": "/agendar/1922-harvest",
   "cahokia-il-34-saint": "/agendar/34-saint",
   "cahokia-il-608-saint": "/agendar/608-saint",
@@ -75,7 +74,6 @@ const BOOK_HREF = {
   "decatur-il-1771-union": "/agendar/1771-union",
   "decatur-il-1825-church": "/agendar/1825-church",
   "decatur-il-1830-lowber": "/agendar/1830-lowber",
-  "decatur-il-1908-union": "/agendar/1908-union",
   "decatur-il-1931-edwards": "/agendar/1931-edwards",
   "decatur-il-1963-31st": "/agendar/1963-31st",
   "decatur-il-1975-st": "/agendar/1975-st",
@@ -144,9 +142,9 @@ const BOOK_HREF = {
   "eaststlouis-il-6401-church": "/agendar/6401-church",
   "eaststlouis-il-826-82nd": "/agendar/826-82nd",
   "evansville-in-731-florida": "/agendar/731-florida",
+  "ferguson-mo-342-dade": "/agendar/342-dade",
   "flint-mi-1038-marengo": "/agendar/1038-marengo",
   "flint-mi-1206-markham": "/agendar/1206-markham",
-  "flint-mi-1545-oklahoma": "/agendar/1545-oklahoma",
   "flint-mi-1733-polly": "/agendar/1733-polly",
   "flint-mi-1817-nebraska": "/agendar/1817-nebraska",
   "flint-mi-2014-dayton": "/agendar/2014-dayton",
@@ -190,7 +188,6 @@ const BOOK_HREF = {
   "muncie-in-1630-elm": "/agendar/1630-elm",
   "newportnews-va-1127-26th": "/agendar/1127-26th",
   "newportnews-va-14557-old": "/agendar/14557-old",
-  "newportnews-va-655-ivy": "/agendar/655-ivy",
   "nokomis-il-304-spruce": "/agendar/304-spruce",
   "peoria-il-1205-sheridan": "/agendar/1205-sheridan",
   "peoria-il-1610-lydia": "/agendar/1610-lydia",
@@ -267,11 +264,10 @@ const BOOK_HREF = {
   "toledo-oh-2-riverside": "/agendar/2-riverside",
   "washingtonpark-il-5617-warren": "/agendar/5617-warren",
   "winchester-in-542-wall": "/agendar/542-wall",
-  "witt-il-529-2nd": "/agendar/529-2nd",
   "woodriver-il-110-12th": "/agendar/110-12th",
   "woodriver-il-46-eckhard": "/agendar/46-eckhard"
 };
-const BOOK_CLOSED = ["centreville-il-112-88th", "detroit-mi-4510-fairview", "nokomis-il-435-cedar", "peoria-il-1214-butler", "peoria-il-2107-wiswall", "peoria-il-2511-madison", "stlouis-mo-4627-maffitt", "zeigler-il-105-baggott"];
+const BOOK_CLOSED = ["detroit-mi-4510-fairview", "nokomis-il-435-cedar", "peoria-il-1214-butler", "peoria-il-2107-wiswall", "peoria-il-2511-madison", "stlouis-mo-4627-maffitt", "zeigler-il-105-baggott"];
 const BOOK_CRM = "https://owner.getownerfinancedhomes.com/book";
 function bookHref(homeId){
   if(BOOK_CLOSED.indexOf(homeId) !== -1) return encodeURIComponent(homeId) + '.html';

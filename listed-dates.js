@@ -72,7 +72,6 @@ const LISTED_ON = {
   "decatur-il-825-elm": "2026-12-07",
   "eaststlouis-il-431-21st": "2026-12-07",
   "eaststlouis-il-59-jarvis": "2026-12-07",
-  "flint-mi-1545-oklahoma": "2026-12-07",
   "flint-mi-1733-polly": "2026-12-07",
   "galesburg-il-235-whitesboro": "2026-12-07",
   "johnstown-pa-118-kingston": "2026-12-07",
@@ -85,7 +84,6 @@ const LISTED_ON = {
   "decatur-il-1505-walnut": "2026-12-08",
   "decatur-il-1755-monroe": "2026-12-08",
   "stlouis-mo-8401-broadway": "2026-12-08",
-  "witt-il-529-2nd": "2026-12-08",
   "decatur-il-1061-decatur": "2026-12-09",
   "hurst-il-211-seba": "2026-12-09",
   "peoria-il-2107-wiswall": "2026-12-09",
@@ -129,7 +127,6 @@ const LISTED_ON = {
   "jennings-mo-5319-wilborn": "2026-12-21",
   "newportnews-va-1127-26th": "2026-12-21",
   "newportnews-va-14557-old": "2026-12-21",
-  "newportnews-va-655-ivy": "2026-12-21",
   "peoria-il-2112-gale": "2026-12-21",
   "peoria-il-601-alexander": "2026-12-21",
   "portsmouth-va-710-hamilton": "2026-12-21",
@@ -142,5 +139,6 @@ const LISTED_ON = {
   "suffolk-va-541-wilson": "2026-12-21",
   "decatur-il-1523-morgan": "2026-12-22",
   "stlouis-mo-1526-linton": "2026-12-22",
-  "stlouis-mo-4627-maffitt": "2026-11-11"
+  "stlouis-mo-4627-maffitt": "2026-11-11",
+  "ferguson-mo-342-dade": "2026-12-23"
 };
