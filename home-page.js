@@ -105,7 +105,9 @@
     ].filter(Boolean).join(" | ");
     const meta = (window.PHOTO_INDEX || {})[h.id] || {};
     const pending = isPending(h);
-    const tag = pending ? "" : ((opts && opts.featured && h.featured) ? "Destacada" : featureTag(h));
+    const spot = !pending && window.featuredNow && featuredNow([h]).length > 0;
+    const duplex = spot && (FEATURED_HOMES.duplex || []).indexOf(h.id) !== -1;
+    const tag = pending ? "" : (spot || (opts && opts.featured && h.featured) ? "Destacada" : featureTag(h));
     const where = [h.address, h.city, h.state].filter(Boolean).join(", ");
     const eager = opts && opts.eager;
     const CARD_SIZES = "(max-width: 860px) calc(100vw - 20px), 480px";
@@ -139,6 +141,7 @@
         <div class="card-price"><span class="num">${money(h.monthlyPayment)}</span><span class="per">/mes</span></div>
         <div class="card-specs">${specs}</div>
         <div class="card-where">${where}</div>
+        ${duplex ? `<div class="card-specs">Dúplex · propiedad completa</div>` : ""}
         ${h.moveIn ? `<div class="card-down">${money(h.moveIn)} de enganche</div>` : ""}
         <div class="card-avail">${pending ? "Pendiente · sin visitas por ahora" : "Disponible ahora"}</div>
         ${away}
@@ -408,7 +411,9 @@
     const available = shown.filter(h => !isPending(h) && !isSold(h));
     const pending = shown.filter(isPending);
     const sold = shown.filter(isSold);
+    const plain = !($("fQ").value||"").trim() && !$("fState").value && !$("fCity").value && !$("fSort").value;
     const blocks = [
+      plain && window.featuredNow ? rowOf("Casas destacadas", featuredNow(shown)) : "",
       rowOf("Disponibles ahora", available),
       rowOf("Pendiente · sin visitas por ahora", pending),
       rowOf("Vendidas recientemente", sold, true)
