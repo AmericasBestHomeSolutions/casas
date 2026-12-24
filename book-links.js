@@ -216,6 +216,7 @@ const BOOK_HREF = {
   "peoria-il-2012-marquette": "/agendar/2012-marquette",
   "peoria-il-2112-gale": "/agendar/2112-gale",
   "peoria-il-2309-malone": "/agendar/2309-malone",
+  "peoria-il-2313-wiswall": "/agendar/2313-wiswall",
   "peoria-il-404-republic": "/agendar/404-republic",
   "peoria-il-422-louisa": "/agendar/422-louisa",
   "peoria-il-601-alexander": "/agendar/601-alexander",
