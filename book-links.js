@@ -252,6 +252,7 @@ const BOOK_HREF = {
   "stlouis-mo-4025-beachwood": "/agendar/4025-beachwood",
   "stlouis-mo-4043-camellia": "/agendar/4043-camellia",
   "stlouis-mo-4221-dardenne": "/agendar/4221-dardenne",
+  "stlouis-mo-4323-obear": "/agendar/4323-obear",
   "stlouis-mo-4519-june": "/agendar/4519-june",
   "stlouis-mo-4521-oakwood": "/agendar/4521-oakwood",
   "stlouis-mo-4527-davison": "/agendar/4527-davison",

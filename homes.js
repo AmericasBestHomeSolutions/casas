@@ -15,7 +15,7 @@ const CONTACT = {
   makeWebhook: "https://hook.us2.make.com/h9jsckkipxxm4ngezfzldtflx4y2efo9",
 };
 
-/* --- las casas (296, generadas desde la web en inglés) --- */
+/* --- las casas (297, generadas desde la web en inglés) --- */
 const HOMES = [
   {
     id: "eaststlouis-il-2008-61st",
@@ -8350,6 +8350,36 @@ const HOMES = [
     cardHeight: 480,
     cardW320: 320,
   },
+  {
+    id: "stlouis-mo-4323-obear",
+    address:     "4323 Obear Ave",
+    zip:         "63107",
+    description: "$700 al mes y $3,000 para mudarse. Esta casa de 2 recámaras y 1 baño en Saint Louis, MO con unos 950 pies cuadrados le da espacio de sobra y un lugar que de verdad es suyo, sin un casero que decida si se queda. El precio de compra es $80,000, fijado por escrito cuando firma, con financiamiento del dueño y ningún banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y júzguela con sus propios ojos. Casas a este pago no se quedan mucho tiempo, así que agende una visita y reserve su horario.",
+    descriptionLang: "es",
+    city:  "Saint Louis",
+    state: "MO",
+    beds:  2,
+    baths: 1,
+    sqft:  "950",
+    lat:   38.668801,
+    lng:   -90.21288,
+    geo:   "exact",
+    status: "Available",
+
+    monthlyPayment: 700,
+    moveIn:         3000,
+    lockedPrice:    80000,
+    termText:       "Financiamiento del dueño a 30 años (contrato de compraventa)",
+
+    heroPhoto: "",
+    photos:    ["images/stlouis-mo-4323-obear-1.jpg", "images/stlouis-mo-4323-obear-2.jpg", "images/stlouis-mo-4323-obear-3.jpg", "images/stlouis-mo-4323-obear-4.jpg", "images/stlouis-mo-4323-obear-5.jpg", "images/stlouis-mo-4323-obear-6.jpg", "images/stlouis-mo-4323-obear-7.jpg", "images/stlouis-mo-4323-obear-8.jpg", "images/stlouis-mo-4323-obear-9.jpg", "images/stlouis-mo-4323-obear-10.jpg", "images/stlouis-mo-4323-obear-11.jpg", "images/stlouis-mo-4323-obear-12.jpg", "images/stlouis-mo-4323-obear-13.jpg", "images/stlouis-mo-4323-obear-14.jpg", "images/stlouis-mo-4323-obear-15.jpg"],
+    hasPhoto: true,
+    photoCount: 16,
+    cardPhoto: "images/cards/stlouis-mo-4323-obear-480.webp",
+    cardWidth: 480,
+    cardHeight: 640,
+    cardW320: 320,
+  },
 ];
 
 /* --- vendidas recientemente: solo ciudad y mes, nunca la dirección --- */
@@ -8463,7 +8493,6 @@ const SOLD_CARDS = [
   {"street": "Green Valley Dr", "city": "Saint Louis", "state": "MO", "soldOn": "2026-11-19", "photo": "images/sold/bekmcxcspdqgsrad.jpg"},
   {"street": "Harvey Ave", "city": "Saint Louis", "state": "MO", "soldOn": "2026-12-07", "photo": "images/sold/ppassxyftehpdrfu.jpg"},
   {"street": "Helen Ave", "city": "Saint Louis", "state": "MO", "soldOn": "2026-12-07", "photo": "images/sold/vsrmcpntmyyhkved.jpg"},
-  {"street": "Obear Ave", "city": "Saint Louis", "state": "MO", "soldOn": "2026-12-08", "photo": "images/sold/gjczhqxrttuqaeqc.jpg"},
   {"street": "Queens Ave", "city": "Saint Louis", "state": "MO", "photo": "images/sold/btsupddvesdswttr.jpg"},
   {"street": "Saint Louis Ave", "city": "Saint Louis", "state": "MO", "soldOn": "2026-12-07", "photo": "images/sold/vfzypwcvtkxvsdyr.jpg"},
   {"street": "Tyrell Dr", "city": "Saint Louis", "state": "MO", "soldOn": "2026-12-07", "photo": "images/sold/gtubswxtfccbezer.jpg"},
