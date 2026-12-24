@@ -7997,7 +7997,7 @@ const HOMES = [
     id: "cahokia-il-1320-williams",
     address:     "1320 Williams St",
     zip:         "62206",
-    description: "$325 al mes y $1,000 para mudarse. Esta casa de 3 recámaras y 1 baño en Cahokia, IL con unos 936 pies cuadrados le da espacio de sobra y un lugar que de verdad es suyo, sin un casero que decida si se queda. El precio de compra es $23,000, fijado por escrito cuando firma, con financiamiento del dueño y ningún banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y júzguela con sus propios ojos. Casas a este pago no se quedan mucho tiempo, así que agende una visita y reserve su horario.",
+    description: "$325 al mes y $1,000 para mudarse. Esta casa de 3 recámaras y 1 baño en Cahokia, IL con aproximadamente 936 pies cuadrados le da espacio para vivir con comodidad y un lugar que es verdaderamente suyo, sin que un casero decida si se queda o se va. El precio de compra es $23,000, fijo por escrito cuando firma, con financiamiento del dueño y sin banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y juzguelo con sus propios ojos. Las casas con este pago no duran mucho en el mercado, así que reserve una visita y asegure su cita.",
     descriptionLang: "es",
     city:  "Cahokia",
     state: "IL",
