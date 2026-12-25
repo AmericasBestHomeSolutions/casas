@@ -244,7 +244,7 @@ const HOMES = [
     id: "peoria-il-422-louisa",
     address:     "422 S Louisa St.",
     zip:         "61605",
-    description: "$335 al mes y $500 para mudarse. Eso es lo que lo separa de tener un hogar propio en Peoria. Esta casa de dos recámaras y un baño le da 928 pies cuadrados para organizar como le plazca, sin que el casero apruebe el color de la pintura o el clavo en la pared. Su pago mensual está escrito en el acuerdo y se mantiene igual, así que no tendrá que estar nervioso cada primavera por un aumento de renta que nunca vio venir. El precio de compra es $22,000, arreglado en papel el día que firma, con financiamiento del dueño y ningún banco en la ecuación. La casa se vende tal como está, y le invitamos a recorrer cada cuarto en persona antes de decidir. A este precio, una casa como esta no espera. Agende una cita ahora para fijar su visita.",
+    description: "$335 al mes y $500 para mudarse. Eso es lo único que la separa de tener una casa propia en Peoria. Esta casa de dos recámaras y un baño le ofrece 928 pies² para arreglar como usted quiera, sin que ningún casero le diga qué color pintar o dónde clavar un clavo. Su pago mensual está escrito en el contrato y se mantiene igual, así que no tiene que estar preocupado cada primavera por un aumento de renta que nunca vio venir. El precio de compra es $22,000, arreglado en papel el día que usted firme, con financiamiento del dueño y sin que ningún banco esté de por medio. La casa se vende tal como está, y usted está bienvenido a caminar por cada cuarto en persona antes de decidir. A este precio, una casa así no va a esperar. Reserve una Visita ahora para programar su cita.",
     descriptionLang: "es",
     city:  "Peoria",
     state: "IL",
