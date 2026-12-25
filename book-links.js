@@ -65,7 +65,6 @@ const BOOK_HREF = {
   "decatur-il-1523-morgan": "/agendar/1523-morgan",
   "decatur-il-1527-decatur": "/agendar/1527-decatur",
   "decatur-il-1553-hickory": "/agendar/1553-hickory",
-  "decatur-il-1578-union": "/agendar/1578-union",
   "decatur-il-1600-john": "/agendar/1600-john",
   "decatur-il-1613-johns": "/agendar/1613-johns",
   "decatur-il-1637-cushing": "/agendar/1637-cushing",
@@ -93,14 +92,12 @@ const BOOK_HREF = {
   "decatur-il-2618-garfield": "/agendar/2618-garfield",
   "decatur-il-2648-prairie": "/agendar/2648-prairie",
   "decatur-il-2827-hickory": "/agendar/2827-hickory",
-  "decatur-il-305-maffit": "/agendar/305-maffit",
   "decatur-il-345-18th": "/agendar/345-18th",
   "decatur-il-346-18th": "/agendar/346-18th",
   "decatur-il-347-stone": "/agendar/347-stone",
   "decatur-il-442-division": "/agendar/442-division",
   "decatur-il-515-boyd": "/agendar/515-boyd",
   "decatur-il-547-garfield": "/agendar/547-garfield",
-  "decatur-il-602-decatur": "/agendar/602-decatur",
   "decatur-il-623-sycamore": "/agendar/623-sycamore",
   "decatur-il-711-miller": "/agendar/711-miller",
   "decatur-il-752-miller": "/agendar/752-miller",
@@ -118,7 +115,6 @@ const BOOK_HREF = {
   "decatur-il-989-packard": "/agendar/989-packard",
   "detroit-mi-15871-fairmount": "/agendar/15871-fairmount",
   "detroit-mi-19171-hanna": "/agendar/19171-hanna",
-  "detroit-mi-8577-mark": "/agendar/8577-mark",
   "eastalton-il-136-illinois": "/agendar/136-illinois",
   "eastalton-il-336-goulding": "/agendar/336-goulding",
   "eaststlouis-il-1311-51st": "/agendar/1311-51st",
@@ -171,7 +167,6 @@ const BOOK_HREF = {
   "hampton-va-27-bacon": "/agendar/27-bacon",
   "harrisburg-il-212-mchaney": "/agendar/212-mchaney",
   "hartford-il-503-market": "/agendar/503-market",
-  "herrin-il-6-c": "/agendar/6-c",
   "highlandpark-mi-19172-andover": "/agendar/19172-andover",
   "hillsdale-mo-2123-rosebud": "/agendar/2123-rosebud",
   "hurst-il-211-seba": "/agendar/211-seba",
@@ -291,7 +286,7 @@ const BOOK_HREF = {
   "woodriver-il-110-12th": "/agendar/110-12th",
   "woodriver-il-46-eckhard": "/agendar/46-eckhard"
 };
-const BOOK_CLOSED = ["detroit-mi-4510-fairview", "nokomis-il-435-cedar", "peoria-il-1214-butler", "peoria-il-2107-wiswall", "peoria-il-2511-madison", "stlouis-mo-4627-maffitt", "zeigler-il-105-baggott"];
+const BOOK_CLOSED = ["decatur-il-305-maffit", "decatur-il-602-decatur", "detroit-mi-4510-fairview", "detroit-mi-8577-mark", "herrin-il-6-c", "nokomis-il-435-cedar", "peoria-il-1214-butler", "peoria-il-2107-wiswall", "peoria-il-2511-madison", "stlouis-mo-4627-maffitt"];
 const BOOK_CRM = "https://owner.getownerfinancedhomes.com/book";
 function bookHref(homeId){
   if(BOOK_CLOSED.indexOf(homeId) !== -1) return encodeURIComponent(homeId) + '.html';
