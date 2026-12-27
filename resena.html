@@ -358,7 +358,7 @@ const REVIEW = {
   $("shareBtn").addEventListener("click", async () => {
     const text = "Acabo de conseguir mi casa con Americas Best Home Solutions. Si ha querido tener casa propia, échele un vistazo:";
     try {
-      if (navigator.share) await navigator.share({ title: "Americas Best Home Solutions", text, url: REVIEW.siteUrl });
+      if (navigator.share) await navigator.share({ text: `${text} ${REVIEW.siteUrl}` });
       else { await navigator.clipboard.writeText(`${text} ${REVIEW.siteUrl}`); $("shareBtn").textContent = "Enlace copiado. Péguelo a un amigo."; }
     } catch(e){ /* user dismissed the share sheet */ }
   });
