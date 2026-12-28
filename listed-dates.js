@@ -60,7 +60,6 @@ const LISTED_ON = {
   "peoria-il-1214-butler": "2026-11-29",
   "stlouis-mo-4221-dardenne": "2026-11-29",
   "ashland-pa-1516-spruce": "2026-12-07",
-  "danville-il-1217-franklin": "2026-12-07",
   "danville-va-422-thomas": "2026-12-07",
   "decatur-il-1015-monroe": "2026-12-07",
   "decatur-il-1637-cushing": "2026-12-07",
@@ -153,12 +152,13 @@ const LISTED_ON = {
   "eaststlouis-il-517-31st": "2026-12-24",
   "stlouis-mo-127-elkan": "2026-12-24",
   "stlouis-mo-5333-jennings": "2026-12-24",
-  "barling-ar-2207-k": "2026-12-24",
   "carbondale-il-615-almond": "2026-12-24",
   "eaststlouis-il-2120-st": "2026-12-24",
   "stlouis-mo-5461-hamilton": "2026-12-24",
   "peoria-il-2313-wiswall": "2026-12-24",
   "birmingham-al-4501-37th": "2026-12-24",
   "stlouis-mo-1919-belt": "2026-12-24",
-  "stlouis-mo-4323-obear": "2026-12-24"
+  "stlouis-mo-4323-obear": "2026-12-24",
+  "murphysboro-il-1916-hortense": "2026-12-28",
+  "stlouis-mo-811-hornsby": "2026-12-28"
 };
