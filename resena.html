@@ -124,7 +124,7 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--pine);box-
   <!-- LOCKED: not eligible yet / bad link / error. Never shows the form. -->
   <div class="card center" id="locked" hidden>
     <h1 id="lockedTitle">Esto se abre cuando su contrato esté firmado</h1>
-    <p class="tagline" id="lockedBody" style="margin:0 auto 18px">Le avisaremos en cuanto esté listo. Gracias por confiarnos su hogar.</p>
+    <p class="tagline" id="lockedBody" style="margin:0 auto 18px">Vuelva a abrirlo después de firmar. Gracias por confiarnos su hogar.</p>
     <a class="btn btn-secondary" id="backRoadmap" href="#" hidden>Volver a su ruta</a>
   </div>
 
@@ -348,7 +348,7 @@ const REVIEW = {
 
   // ── Facebook: copy their words, open our recommendations tab ─
   $("fbBtn").addEventListener("click", async () => {
-    const text = lastComment || "Conseguí mi casa con Americas Best Home Solutions. Lo hicieron posible cuando el banco dijo que no, y estuvieron conmigo en cada paso. Si ha querido tener casa propia, llámelos.";
+    const text = lastComment || "Estoy comprando mi casa con Americas Best Home Solutions. Lo hicieron posible cuando el banco dijo que no, y estuvieron conmigo en cada paso. Si ha querido tener casa propia, llámelos.";
     try { await navigator.clipboard.writeText(text); } catch(e){ /* older browsers: they can type it */ }
     $("fbAfter").hidden = false;
     window.open(REVIEW.fbReviewUrl, "_blank", "noopener");
@@ -356,7 +356,7 @@ const REVIEW = {
 
   // ── share with a friend (referral) ─────────────────────────
   $("shareBtn").addEventListener("click", async () => {
-    const text = "Acabo de conseguir mi casa con Americas Best Home Solutions. Si ha querido tener casa propia, échele un vistazo:";
+    const text = "Estoy comprando mi casa con Americas Best Home Solutions. Si ha querido tener casa propia, échele un vistazo:";
     try {
       if (navigator.share) await navigator.share({ text: `${text} ${REVIEW.siteUrl}` });
       else { await navigator.clipboard.writeText(`${text} ${REVIEW.siteUrl}`); $("shareBtn").textContent = "Enlace copiado. Péguelo a un amigo."; }
