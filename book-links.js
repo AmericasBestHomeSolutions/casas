@@ -116,6 +116,7 @@ const BOOK_HREF = {
   "decatur-il-945-packard": "/agendar/945-packard",
   "decatur-il-957-view": "/agendar/957-view",
   "decatur-il-989-packard": "/agendar/989-packard",
+  "decatur-va-1230-olive": "/agendar/1230-olive",
   "detroit-mi-15871-fairmount": "/agendar/15871-fairmount",
   "detroit-mi-19171-hanna": "/agendar/19171-hanna",
   "dorchester-in-200-garrison": "/agendar/200-garrison",
@@ -283,6 +284,7 @@ const BOOK_HREF = {
   "suffolk-va-541-wilson": "/agendar/541-wilson",
   "toledo-oh-2-riverside": "/agendar/2-riverside",
   "washingtonpark-il-5617-warren": "/agendar/5617-warren",
+  "westfrankfort-il-210-elm": "/agendar/210-elm",
   "winchester-in-542-wall": "/agendar/542-wall",
   "woodriver-il-110-12th": "/agendar/110-12th",
   "woodriver-il-46-eckhard": "/agendar/46-eckhard"

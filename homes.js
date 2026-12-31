@@ -15,7 +15,7 @@ const CONTACT = {
   makeWebhook: "https://hook.us2.make.com/h9jsckkipxxm4ngezfzldtflx4y2efo9",
 };
 
-/* --- las casas (300, generadas desde la web en inglés) --- */
+/* --- las casas (302, generadas desde la web en inglés) --- */
 const HOMES = [
   {
     id: "eaststlouis-il-2008-61st",
@@ -8476,6 +8476,64 @@ const HOMES = [
     hasPhoto: false,
     photoCount: 0,
     cardPhoto: "images/cards/stlouis-mo-717-beardsley-480.webp",
+    cardWidth: 480,
+    cardHeight: 480,
+    cardW320: 320,
+  },
+  {
+    id: "decatur-va-1230-olive",
+    address:     "1230 E Olive St",
+    description: "$860 al mes y $1,500 para mudarse. Esta casa de 2 recámaras y 1 baño en Decatur, VA con unos 780 pies cuadrados le da espacio de sobra y un lugar que de verdad es suyo, sin un casero que decida si se queda. El precio de compra es $79,001, fijado por escrito cuando firma, con financiamiento del dueño y ningún banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y júzguela con sus propios ojos. Casas a este pago no se quedan mucho tiempo, así que agende una visita y reserve su horario.",
+    descriptionLang: "es",
+    city:  "Decatur",
+    state: "VA",
+    beds:  2,
+    baths: 1,
+    sqft:  "780",
+    lat:   39.860399,
+    lng:   -88.940394,
+    geo:   "exact",
+    status: "Available",
+
+    monthlyPayment: 860,
+    moveIn:         1500,
+    lockedPrice:    79001,
+    termText:       "Financiamiento del dueño a 30 años (contrato de compraventa)",
+
+    heroPhoto: "",
+    photos:    [],
+    hasPhoto: false,
+    photoCount: 0,
+    cardPhoto: "images/cards/decatur-va-1230-olive-480.webp",
+    cardWidth: 480,
+    cardHeight: 480,
+    cardW320: 320,
+  },
+  {
+    id: "westfrankfort-il-210-elm",
+    address:     "210 W Elm Street",
+    description: "$695 al mes y $1,500 para mudarse. Esta casa de 2 recámaras y 1 baño en West Frankfort, IL con unos 1,000 pies cuadrados le da espacio de sobra y un lugar que de verdad es suyo, sin un casero que decida si se queda. El precio de compra es $69,000, fijado por escrito cuando firma, con financiamiento del dueño y ningún banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y júzguela con sus propios ojos. Casas a este pago no se quedan mucho tiempo, así que agende una visita y reserve su horario.",
+    descriptionLang: "es",
+    city:  "West Frankfort",
+    state: "IL",
+    beds:  2,
+    baths: 1,
+    sqft:  "1000",
+    lat:   37.896147,
+    lng:   -88.930105,
+    geo:   "exact",
+    status: "Available",
+
+    monthlyPayment: 695,
+    moveIn:         1500,
+    lockedPrice:    69000,
+    termText:       "Financiamiento del dueño a 30 años (contrato de compraventa)",
+
+    heroPhoto: "",
+    photos:    [],
+    hasPhoto: false,
+    photoCount: 0,
+    cardPhoto: "images/cards/westfrankfort-il-210-elm-480.webp",
     cardWidth: 480,
     cardHeight: 480,
     cardW320: 320,
