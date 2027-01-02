@@ -15,7 +15,7 @@ const CONTACT = {
   makeWebhook: "https://hook.us2.make.com/h9jsckkipxxm4ngezfzldtflx4y2efo9",
 };
 
-/* --- las casas (302, generadas desde la web en inglés) --- */
+/* --- las casas (303, generadas desde la web en inglés) --- */
 const HOMES = [
   {
     id: "eaststlouis-il-2008-61st",
@@ -8535,6 +8535,35 @@ const HOMES = [
     hasPhoto: false,
     photoCount: 0,
     cardPhoto: "images/cards/dorchester-il-200-garrison-480.webp",
+    cardWidth: 480,
+    cardHeight: 480,
+    cardW320: 320,
+  },
+  {
+    id: "stlouis-mo-70-reasor",
+    address:     "70 Reasor Dr",
+    description: "$1,100 al mes y $5,000 para mudarse. Esta casa de 2 recámaras y 1 baño en Saint Louis, MO con unos 944 pies cuadrados le da espacio de sobra y un lugar que de verdad es suyo, sin un casero que decida si se queda. El precio de compra es $130,000, fijado por escrito cuando firma, con financiamiento del dueño y ningún banco en el medio. Se vende tal como está, así que venga a recorrer cada cuarto y júzguela con sus propios ojos. Casas a este pago no se quedan mucho tiempo, así que agende una visita y reserve su horario.",
+    descriptionLang: "es",
+    city:  "Saint Louis",
+    state: "MO",
+    beds:  2,
+    baths: 1,
+    sqft:  "944",
+    lat:   38.76172,
+    lng:   -90.315272,
+    geo:   "exact",
+    status: "Available",
+
+    monthlyPayment: 1100,
+    moveIn:         5000,
+    lockedPrice:    130000,
+    termText:       "Financiamiento del dueño a 30 años (contrato de compraventa)",
+
+    heroPhoto: "",
+    photos:    [],
+    hasPhoto: false,
+    photoCount: 0,
+    cardPhoto: "images/cards/stlouis-mo-70-reasor-480.webp",
     cardWidth: 480,
     cardHeight: 480,
     cardW320: 320,

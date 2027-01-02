@@ -266,6 +266,7 @@ const BOOK_HREF = {
   "stlouis-mo-6109-lillian": "/agendar/6109-lillian",
   "stlouis-mo-6211-bircher": "/agendar/6211-bircher",
   "stlouis-mo-6582-saint": "/agendar/6582-saint",
+  "stlouis-mo-70-reasor": "/agendar/70-reasor",
   "stlouis-mo-7014-greenway": "/agendar/7014-greenway",
   "stlouis-mo-717-beardsley": "/agendar/717-beardsley",
   "stlouis-mo-7316-park": "/agendar/7316-park",
